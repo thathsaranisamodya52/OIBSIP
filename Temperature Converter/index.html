@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter | Oasis Infobyte</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://googleapis.com" rel="stylesheet" />
+</head>
+<body>
+
+  <main class="split-container">
+    <!-- Left Side: Visual & Scale Reference Panel -->
+    <section class="left-panel">
+      <div class="left-overlay">
+        <span class="pill-tag">PRECISION TOOL</span>
+        <h2>Instant Scale Conversion</h2>
+        <p>
+          Seamlessly switch between Celsius, Fahrenheit, and Kelvin with built-in absolute-zero validation.
+        </p>
+
+        <!-- Thermometer Icon -->
+        <div class="thermo-graphic">
+          <svg width="95" height="95" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+            <circle cx="11.5" cy="17.5" r="1.5" fill="currentColor"/>
+            <line x1="11.5" y1="8" x2="11.5" y2="16"/>
+            <line x1="17" y1="6" x2="20" y2="6"/>
+            <line x1="17" y1="10" x2="19" y2="10"/>
+            <line x1="17" y1="14" x2="20" y2="14"/>
+          </svg>
+        </div>
+
+        <div class="quick-facts">
+          <div><strong>0 °C</strong> = 32 °F = 273.15 K</div>
+          <div><strong>100 °C</strong> = 212 °F = 373.15 K</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Side: Temperature Converter Card -->
+    <section class="right-panel">
+      <span class="badge">OIBSIP • LEVEL 1 TASK 3</span>
+      <h1>Temperature Converter</h1>
+      <p class="subtitle">Convert accurately between Celsius, Fahrenheit, and Kelvin.</p>
+
+      <!-- Input Field -->
+      <div class="form-group">
+        <label for="temp-input">Enter Temperature</label>
+        <input
+          type="text"
+          id="temp-input"
+          placeholder="e.g., 37 or -40"
+          autocomplete="off"
+        />
+        <span id="error-msg" class="error-text" role="alert"></span>
+      </div>
+
+      <!-- Unit Selectors -->
+      <div class="unit-row">
+        <div class="form-group">
+          <label for="from-unit">From Unit</label>
+          <select id="from-unit">
+            <option value="C" selected>Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+          </select>
+        </div>
+
+        <button type="button" id="swap-btn" class="swap-btn" title="Swap Units" aria-label="Swap Units">⇄</button>
+
+        <div class="form-group">
+          <label for="to-unit">To Unit</label>
+          <select id="to-unit">
+            <option value="C">Celsius (°C)</option>
+            <option value="F" selected>Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Convert Button -->
+      <button type="button" id="convert-btn" class="convert-btn">CONVERT TEMPERATURE</button>
+
+      <!-- Result Display -->
+      <div class="result-box" id="result-box">
+        <span class="result-label">Converted Result</span>
+        <div id="result-value" class="result-value">--</div>
+        <div id="all-units" class="all-units"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
