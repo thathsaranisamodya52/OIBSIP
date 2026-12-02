@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Registration System</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="split-layout">
+        <!-- Left Side Branding & Hero Text -->
+        <div class="left-content">
+            <div class="brand-logo">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot blue"></span>
+                <span class="brand-name">SecureAuth</span>
+            </div>
+            
+            <p class="eyebrow">AUTHENTICATION PORTAL</p>
+            <h1 class="hero-title">Every project your team has ever loved, in one place.</h1>
+            
+            <div class="palette-tags">
+                <span class="tag-pill">🔒 SHA-256 Encrypted</span>
+                <span class="tag-pill">⚡ Instant Access</span>
+            </div>
+        </div>
+
+        <!-- Right Side Glassmorphism Auth Card -->
+        <div class="auth-container glass-card">
+            <!-- Toggle Tabs -->
+            <div class="tab-header">
+                <button id="login-tab" class="tab-btn active">Sign in</button>
+                <button id="register-tab" class="tab-btn">Create account</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form active">
+                <h2>Sign in</h2>
+                <p class="subtitle">Good to see you again.</p>
+                
+                <div class="input-group">
+                    <label for="login-email">Email address or Username</label>
+                    <input type="text" id="login-email" placeholder="you@domain.com">
+                </div>
+
+                <div class="input-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="••••••••">
+                </div>
+
+                <p id="login-error" class="message error"></p>
+                <button type="submit" class="submit-btn">Sign in &rarr;</button>
+            </form>
+
+            <!-- Registration Form -->
+            <form id="register-form" class="auth-form">
+                <h2>Create account</h2>
+                <p class="subtitle">Register to unlock your protected dashboard.</p>
+
+                <div class="input-group">
+                    <label for="reg-email">Email address or Username</label>
+                    <input type="text" id="reg-email" placeholder="you@domain.com">
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-password">Password</label>
+                    <input type="password" id="reg-password" placeholder="Min. 8 chars & 1 number">
+                </div>
+
+                <p id="reg-message" class="message"></p>
+                <button type="submit" class="submit-btn">Register &rarr;</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
