@@ -1,0 +1,225 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Font Style 1: Sans-serif for body */
+    line-height: 1.8;
+    color: #2c3e50;
+    background-color: #f8f9fa;
+}
+
+h1, h2, blockquote {
+    font-family: 'Playfair Display', serif; /* Font Style 2: Serif for headings & quotes */
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: #1a252f; /* Dark Navy Background */
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: #bdc3c7;
+    margin-bottom: 30px;
+}
+
+.image-container {
+    background-color: #2c3e50;
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+    max-width: 100%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    max-height: 420px;
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto;
+}
+
+.caption {
+    font-size: 0.9rem;
+    color: #ecf0f1;
+    margin-top: 12px;
+    font-style: italic;
+}
+
+/* Biography Section (Background Colour 1) */
+.bio-section {
+    background-color: #ffffff;
+    padding: 60px 20px;
+}
+
+.bio-section h2, .timeline-section h2 {
+    font-size: 2.2rem;
+    color: #1a252f;
+    margin-bottom: 25px;
+    text-align: center;
+    border-bottom: 3px solid #2980b9;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.bio-section .container, .timeline-section .container {
+    text-align: center;
+}
+
+.bio-section p {
+    text-align: left;
+    margin-bottom: 18px;
+    font-size: 1.05rem;
+    color: #34495e;
+}
+
+/* Quote Block Section */
+.quote-section {
+    background-color:  #1a252f; /* Warm Orange Accent */
+    color: #ffffff;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+blockquote {
+    font-size: 1.5rem;
+    font-style: italic;
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+blockquote cite {
+    display: block;
+    margin-top: 15px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+}
+
+/* Timeline Section (Background Colour 2) */
+.timeline-section {
+    background-color: #eef2f5;
+    padding: 60px 20px;
+}
+
+.timeline-list {
+    text-align: left;
+    max-width: 700px;
+    margin: 20px auto 0;
+    padding-left: 20px;
+}
+
+.timeline-list li {
+    background: #ffffff;
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    border-left: 4px solid #2980b9;
+    border-radius: 5px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    font-size: 1rem;
+}
+
+/* Footer */
+footer {
+    background-color: #1a252f;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+    blockquote {
+        font-size: 1.2rem;
+    }
+    .bio-section h2, .timeline-section h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation Bar Styles */
+.navbar {
+    background-color: #111820; /* තද නිල් පැහැය */
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #3498db; /* Hover කළ විට දීප්තිමත් නිල් පැහැය */
+}
+
+/* Mobile Responsive Menu */
+@media (max-width: 600px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .nav-links {
+        gap: 15px;
+    }
+}

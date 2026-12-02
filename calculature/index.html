@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OIBSIP Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <div id="previous-operand" class="previous-operand"></div>
+            <div id="current-operand" class="current-operand">0</div>
+        </div>
+        <div class="buttons-grid">
+            <button data-clear class="span-two btn-control">C</button>
+            <button data-delete class="btn-control">DEL</button>
+            <button data-operator="÷" class="btn-operator">÷</button>
+            
+            <button data-number>7</button>
+            <button data-number>8</button>
+            <button data-number>9</button>
+            <button data-operator="×" class="btn-operator">×</button>
+            
+            <button data-number>4</button>
+            <button data-number>5</button>
+            <button data-number>6</button>
+            <button data-operator="−" class="btn-operator">−</button>
+            
+            <button data-number>1</button>
+            <button data-number>2</button>
+            <button data-number>3</button>
+            <button data-operator="+" class="btn-operator">+</button>
+            
+            <button data-number>.</button>
+            <button data-number>0</button>
+            <button data-equals class="span-two btn-equals">=</button>
+        </div>
+    </div>
+
+     <section class="info-panel">
+            <span class="badge">OIBSIP • LEVEL 2 TASK 1</span>
+            <h1>Standard Calculator</h1>
+            <p class="description">
+                A fast, responsive web calculator built with clean HTML, CSS Grid, and vanilla JavaScript. Designed for accurate everyday arithmetic with built-in zero-division protection.
+            </p>
+
+            <div class="features-box">
+                <h3>Key Features</h3>
+                <ul>
+                    <li>Chained arithmetic operations (+, −, ×, ÷)</li>
+                    <li>Floating-point precision rounding</li>
+                    <li>Zero-division error handling</li>
+                    <li>Instant clear (C) & backspace (DEL)</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
